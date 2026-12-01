@@ -7,7 +7,7 @@ These tracks are **content fuel** for the primary offer: **Grateful Habit OS —
 Use the music under Shorts / Reels that end on the live checkout.  
 Do **not** push a separate $27 Gumroad product until the $19 SKU has confirmed sales + payouts clear.
 
-**Live Checkout (only one allowed):**  
+**Historical Whop checkout (do not use as current CTA):**  
 https://whop.com/checkout/ch_T70dt1eBZWMWABb/
 
 ---
@@ -56,4 +56,4 @@ This is the unified system. Music is not a separate product right now. It is the
 **Suno Video Factory:** https://github.com/planlifegrateful-lang/suno-video-factory  
 **Suno Profile:** https://suno.com/@planlifegrateful
 
-Alhamdulillah. Use the tracks. Drive the $19.
+Alhamdulillah. Use the tracks as content assets. Confirm the active storefront and current offer before adding a sales CTA.
