@@ -2,7 +2,7 @@
 
 **Faith-rooted motivational Islamic anthems ready for Suno + content that drives the live cash path.**
 
-**Current role (2026-10-04 lock):**  
+**Historical project note — December 1, 2026:** The October 4, 2026 checkout, $19 price and launch instructions below are historical records. They are not a current offer or verified payment link. Use only a Gumroad or Payhip listing after checking its live product, checkout, delivery and payout status.  
 These tracks are **content fuel** for the primary offer: **Grateful Habit OS — $19**.  
 Use the music under Shorts / Reels that end on the live checkout.  
 Do **not** push a separate $27 Gumroad product until the $19 SKU has confirmed sales + payouts clear.
